@@ -8,6 +8,7 @@ public class SavingsAccount extends Account{
     }
 
     public double interestCalc(double balance, double interestPercent){
-        return balance + (balance * interestPercent);
+        return balance + (balance * interestPercent/100);
+
     }
 }

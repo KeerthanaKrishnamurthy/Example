@@ -12,9 +12,6 @@ public class Account {
 
 
 
-
-
-
     public String getAccountNum() {
         return accountNum;
     }
@@ -38,4 +35,6 @@ public class Account {
     public void setBalance(double balance) {
         this.balance = balance;
     }
+
+
 }
