@@ -6,6 +6,7 @@ public class CheckingAccount extends Account{
         super.deposit(amount);
     }
 
+
     public double interestCalc(double balance, double interestPercent){
         return balance + (balance * interestPercent/100);
     }

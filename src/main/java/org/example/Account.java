@@ -5,6 +5,8 @@ public class Account {
     private String accountNum = "A1";
     String accHolderName;
     double balance;
+    double interestRate;
+
 
     public void deposit(double amount){
         balance += amount;
