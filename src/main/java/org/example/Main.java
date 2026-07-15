@@ -7,5 +7,8 @@ public class Main {
         SavingsAccount savingsAccount = new SavingsAccount();
         System.out.println(account.getAccountNum());
         System.out.println(savingsAccount.interestCalc(500, 10.5));
+        CheckingAccount checkingAccount = new CheckingAccount();
+        System.out.println(checkingAccount.getAccountNum());
+        System.out.println(checkingAccount.getBalance());
     }
 }
